@@ -1,0 +1,143 @@
+.header{
+    height: 65px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(177, 176, 176);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    z-index: 100;
+}
+.left-header{
+    display: flex;
+    align-items: center;
+}
+.Youtube-logo{
+height: 100px;
+margin-left: 25px;
+}
+.hamburger-menu{
+    height: 30px;
+    margin-left:25PX;
+}
+.middle-header{
+flex: 1;
+margin-left: 70px;
+margin-right: 35px;
+max-width: 450px;
+display: flex;
+align-items: center;
+}
+.search-btn{
+height: 44px;
+width: 60px;
+background-color: rgb(240, 240, 240);
+border: 1px solid rgb(192, 192, 192) ;
+margin-left: -1px;
+margin-right: 10px;
+position: relative;
+}
+.search-btn,
+.mic-btn,
+.video-plus-container,
+.menu-icon-container,
+.n-r{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search-btn .tooltip, 
+.mic-btn .tooltip,
+.video-plus-container .tooltip,
+.menu-icon-container .tooltip,
+.n-r .tooltip{
+    font-family: Roboto,Arial;
+    position: absolute;
+    background-color: gray;
+    color: white;
+    padding-left:8px;
+    padding-right:8px;
+    padding-bottom:4px;
+    padding-top:4px;
+    border-radius: 2px;
+    font-size: 12px;
+    bottom:-20px;
+    opacity: 0;
+    transition:opacity 0.15s;
+    pointer-events: none;
+    white-space:nowrap;
+}
+.search-btn:hover .tooltip,
+.mic-btn:hover .tooltip,
+.video-plus-container:hover .tooltip,
+.menu-icon-container:hover .tooltip,
+.n-r:hover .tooltip{
+    opacity: 1;
+}
+.search-button{
+    height: 30px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+}
+.mic-btn{
+    position: relative;
+}
+.search-box{
+    flex: 1;
+    height: 40px;
+    padding-left: 10px;
+    font-size: 16px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgba(177, 176, 176, 0.705);
+    border-radius: 2px;
+    box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+    width: 0;
+}
+.search-box::placeholder{
+    font-family: Roboto, Arial;
+    font-size: 16px;
+}
+.mic-btn{
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    border: none;
+     background-color: rgb(245, 245, 245);
+}
+.microphone{
+    height: 30px;
+    background-color: rgb(245, 245, 245);
+}
+.right-header{
+width: 200px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin-right: 24px;
+flex-shrink: 0;
+padding: 30px;
+}
+.video-plus{
+    height: 40px;
+    padding-right: 30px;
+}
+.menu-icon{
+    height: 28px;
+    padding-right: 35px;
+}
+.nt-icon{
+    height: 30px;
+     padding-right: 35px;
+}
+.ch-icon{
+    height: 35px;
+    border-radius: 16px;
+}
